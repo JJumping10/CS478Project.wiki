@@ -1,6 +1,6 @@
 # 09/03/2026
 ## Absent
-Paul and Dylan
+#### Paul and Dylan
 ## Meeting Summary
 ### What did we talk about and or get done.
 #### 1.Edited the Project Proposal Slides
@@ -11,4 +11,4 @@ Paul and Dylan
 ### What do we plan to do next?
 #### 1.Start on the game
 ## Duration
-30 Minutes
+#### 60 Minutes
