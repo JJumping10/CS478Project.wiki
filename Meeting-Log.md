@@ -24,3 +24,16 @@
 #### 1. Present the Project Proposal Slides
 ## Duration
 #### 60 minutes
+
+## 09/17/2026
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. DevSetup assignment
+#### 2. Individual roles
+#### 3. Game structure and mechanics
+### What are we working on?
+#### 1. DevSetup assignment
+### What do we plan to do next?
+#### 1. Start to develop the game
+## Duration
+#### 60 minutes
