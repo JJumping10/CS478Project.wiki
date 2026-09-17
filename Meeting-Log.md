@@ -25,7 +25,7 @@
 ## Duration
 #### 60 minutes
 
-## 09/17/2026
+# 09/17/2026
 ## Meeting Summary
 ### What did we talk about and/or get done?
 #### 1. DevSetup assignment
