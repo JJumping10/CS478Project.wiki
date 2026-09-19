@@ -11,9 +11,4 @@ Scripting:
 Version Control/Sharing:
 * Git 
 * GitBash 
-* GitHub 
-
-**Roles**
-* Gameplay mechanist: Dylan 
-* UI: Paul 
-* Level/Map: Jason/Brendan 
+* GitHub
