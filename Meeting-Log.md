@@ -37,3 +37,17 @@
 #### 1. Start to develop the game
 ## Duration
 #### 60 minutes
+
+# 09/24/2026
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. "Presentation on Implementation" Presentation
+#### 2. User Story
+### What are we working on?
+#### 1. "Presentation on Implementation" Presentation
+#### 2. User Story
+### What do we plan to do next?
+#### 1. Get prepared to present the "Presentation on Implementation" Presentation
+#### 2. Possibly starting on developing the game
+## Duration
+#### 60 minutes
