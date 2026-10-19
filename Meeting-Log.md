@@ -51,3 +51,40 @@
 #### 2. Possibly starting on developing the game
 ## Duration
 #### 60 minutes
+
+# 09/29/2026
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. UML assignment
+#### 2. User Story on Github Wiki
+### What are we working on?
+#### 1. Creating User Story on Github Wiki
+### What do we plan to do next?
+#### 1. Working on the game physics, levels, assets, and UI
+## Duration
+#### 60 minutes
+
+# 07/09/2026
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. (Design Document assignment) UML Component Diagrams, Class Diagrams, and UI Designs on Github Wiki
+#### 2. Discussed progress on the game
+### What are we working on?
+#### 1. Creating UML Component Diagrams, Class Diagrams, and UI Designs on Github Wiki
+### What do we plan to do next?
+#### 1. Combine the branches we all worked on into main
+## Duration
+#### 60 minutes
+
+# 07/15/2026
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. Discussed the Unit Test assignment
+#### 2. Discussed progress on the game
+#### 3. Explained the branches created and implemented
+### What are we working on?
+#### 1. Combining all current branches into main
+### What do we plan to do next?
+#### 1. Continue working on the game
+## Duration
+#### 60 minutes
