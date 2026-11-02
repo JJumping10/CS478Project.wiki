@@ -88,3 +88,31 @@
 #### 1. Continue working on the game
 ## Duration
 #### 60 minutes
+
+# 07/22/2026
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. Discussed progress on the game
+#### 2. Talked about possible features
+### What are we working on?
+#### 1. Making more progress on our own side of things in the game
+### What do we plan to do next?
+#### 1. Continue working on the game
+## Duration
+#### 60 minutes
+
+# 07/29/2026
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. Discussed progress on the game
+#### 2. Talked about possible features
+#### 3. The start of making the demo presentation
+### What are we working on?
+#### 1. Making more progress on our own side of things in the game
+#### 2. The demo presentation
+### What do we plan to do next?
+#### 1. Continue working on the game
+#### 2. Make our second major merge to main
+#### 3. Get ready to present
+## Duration
+#### 60 minutes
