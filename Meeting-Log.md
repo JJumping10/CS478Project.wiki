@@ -64,7 +64,7 @@
 ## Duration
 #### 60 minutes
 
-# 07/09/2026
+# 10/08/2026
 ## Meeting Summary
 ### What did we talk about and/or get done?
 #### 1. (Design Document assignment) UML Component Diagrams, Class Diagrams, and UI Designs on Github Wiki
@@ -76,7 +76,7 @@
 ## Duration
 #### 60 minutes
 
-# 07/15/2026
+# 10/15/2026
 ## Meeting Summary
 ### What did we talk about and/or get done?
 #### 1. Discussed the Unit Test assignment
@@ -89,7 +89,7 @@
 ## Duration
 #### 60 minutes
 
-# 07/22/2026
+# 10/22/2026
 ## Meeting Summary
 ### What did we talk about and/or get done?
 #### 1. Discussed progress on the game
@@ -101,7 +101,7 @@
 ## Duration
 #### 60 minutes
 
-# 07/29/2026
+# 10/29/2026
 ## Meeting Summary
 ### What did we talk about and/or get done?
 #### 1. Discussed progress on the game
@@ -114,5 +114,51 @@
 #### 1. Continue working on the game
 #### 2. Make our second major merge to main
 #### 3. Get ready to present
+## Duration
+#### 60 minutes
+
+# 11/03/2026
+## Absent
+#### Brendan
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. Discussed progress on the game
+#### 2. Talked about possible features
+#### 3. Rehearsing the demo presentation
+### What are we working on?
+#### 1. Making more progress on our own side of things in the game
+#### 2. Finalizing the demo presentation
+### What do we plan to do next?
+#### 1. Continue working on the game
+#### 2. Get ready to present
+## Duration
+#### 60 minutes
+
+# 11/12/2026
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. Discussed progress on the game
+#### 2. Talked about possible features
+### What are we working on?
+#### 1. Making more progress on our own side of things in the game
+### What do we plan to do next?
+#### 1. Continue working on the game
+## Duration
+#### 60 minutes
+
+# 11/19/2026
+## Absent
+#### Paul
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. Discussed progress on the game
+#### 2. Talked about possible features
+#### 3. Mentioned the next demo presentation
+### What are we working on?
+#### 1. Making more progress on our own side of things in the game
+#### 2. The next demo presentation
+### What do we plan to do next?
+#### 1. Continue working on the game
+#### 2. Start working on the next demo presentation
 ## Duration
 #### 60 minutes
