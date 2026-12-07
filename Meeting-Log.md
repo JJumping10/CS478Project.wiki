@@ -162,3 +162,34 @@
 #### 2. Start working on the next demo presentation
 ## Duration
 #### 60 minutes
+
+# 12/01/2026
+## Absent
+#### Dylan and Brendan
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. Discussed progress on the game
+#### 2. Discussed the next demo presentation
+### What are we working on?
+#### 1. Making more progress on our own side of things in the game
+#### 2. The next demo presentation content
+### What do we plan to do next?
+#### 1. Continue finalizing the game for demo
+#### 2. Working on the next demo presentation
+## Duration
+#### 60 minutes
+
+# 12/03/2026
+## Absent
+#### Dylan
+## Meeting Summary
+### What did we talk about and/or get done?
+#### 1. Discussed the game for demonstration
+#### 2. Rehearsing the demo presentation
+### What are we working on?
+#### 1. Polishing the game for demonstration
+#### 2. The next demo presentation style of the slides
+### What do we plan to do next?
+#### 1. Present the demo presentation
+## Duration
+#### 60 minutes
